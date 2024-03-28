@@ -1,6 +1,6 @@
 *En base al proyecto del semestre pasado, los estados identificados para cada Alpha's son los siguientes:*
 
-StakeHolder:
+## StakeHolder:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/af9b9fd5-6b6f-4d8a-ac17-315a5c5069d3)
 Argumento: .....
