@@ -1,1 +1,1 @@
-*Los estados identificados para cada Alpha's son los siguientes:*
+> *Los estados identificados para cada Alpha's son los siguientes:*
