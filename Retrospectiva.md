@@ -11,3 +11,9 @@ Argumento: .....
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/947f1037-5616-46ed-b8f6-631911f27257)
 
 Argumento: .....
+
+## Software System:
+
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/0be1f7ef-bddb-4eee-8c6c-1f38584f987a)
+
+Argumento: .....
