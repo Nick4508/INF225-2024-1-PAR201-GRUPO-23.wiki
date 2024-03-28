@@ -17,3 +17,9 @@ Argumento: .....
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/0be1f7ef-bddb-4eee-8c6c-1f38584f987a)
 
 Argumento: .....
+
+## Work:
+
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5ab66053-fc8e-4baf-8e29-50e533856a12)
+
+Argumento: .....
