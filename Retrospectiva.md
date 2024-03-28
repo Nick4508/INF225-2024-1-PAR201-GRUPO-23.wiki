@@ -23,3 +23,9 @@ Argumento: .....
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5ab66053-fc8e-4baf-8e29-50e533856a12)
 
 Argumento: .....
+
+## Way of working
+
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/bbe0ce18-13ec-4aad-88b8-327c94337357)
+
+Argumento: ......
