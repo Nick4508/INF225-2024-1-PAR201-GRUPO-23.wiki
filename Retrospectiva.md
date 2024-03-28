@@ -22,7 +22,7 @@ Argumento: .....
 
 Argumento: .....
 
-## Way of working
+## Way of working:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/bbe0ce18-13ec-4aad-88b8-327c94337357)
 
