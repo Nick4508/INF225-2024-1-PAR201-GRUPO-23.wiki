@@ -26,7 +26,7 @@ Argumento: .....
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/bbe0ce18-13ec-4aad-88b8-327c94337357)
 
-Argumento: Argumento: Dado que el proyecto es nuevo para algunos integrantes del equipo, no se ha analizado a profundidad por todo el equipo, y a su vez la accesibilidad no era para todo el grupo. 
+Argumento: Dado que el proyecto es nuevo para algunos integrantes del equipo, no se ha analizado a profundidad por todo el equipo, y a su vez la accesibilidad no era para todo el grupo. 
 
 ## Team:
 
