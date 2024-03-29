@@ -43,5 +43,9 @@ Argumento: .....
 
 
 
-Medidas: implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
+requirements: implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
 en pequeñas tareas para luego acomodarlos al proyecto.
+
+WOW:Para pasar al siguiente estado es necesario configurar los sistemas y herramientas a utilizar
+en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible
+superar los dos puntos que faltan del estado "In Place"
