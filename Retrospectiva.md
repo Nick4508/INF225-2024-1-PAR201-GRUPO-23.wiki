@@ -36,6 +36,6 @@ Argumento: .....
 
 ## Requirements:
 
-![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/cc475c1e-4e75-4935-8626-44fbf1747819)
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/3f207600-2300-497e-961e-d5702616a854)
 
 Argumento: .....
