@@ -24,7 +24,7 @@ Argumento: .....
 
 ## Way of working:
 
-![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/bbe0ce18-13ec-4aad-88b8-327c94337357)
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/2d2439c3-9b45-4245-a2b2-3e791e8ee7dd)
 
 Argumento: 
 
