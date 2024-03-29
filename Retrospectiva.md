@@ -39,3 +39,9 @@ Argumento: .....
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/3f207600-2300-497e-961e-d5702616a854)
 
 Argumento: .....
+
+
+
+
+Medidas: implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
+en pequeñas tareas para luego acomodarlos al proyecto.
