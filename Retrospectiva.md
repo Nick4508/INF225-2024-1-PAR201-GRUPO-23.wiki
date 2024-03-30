@@ -17,29 +17,31 @@
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/0be1f7ef-bddb-4eee-8c6c-1f38584f987a)
 
+- Respecto a este Alpha consideramos que estamos en el estado *Ready*, ya que el Software realizado cumple el propósito para el cual fue concebido pero no cumple con el último punto porque necesitaría estar desplegado y contar con planes para tener el soporte necesario en caso de alguna eventualidad.
+
 ### Work:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5ab66053-fc8e-4baf-8e29-50e533856a12)
 
-Argumento: .....
+- Respecto a este Alpha consideramos que estamos en el estado *Under Control*, ya que se avanzaba constantemente, pero se avanzaba en vista a la entrega final, y los puntos expuestos en este tema son puntos específicos que no se tuvieron en cuenta como **Risk Under Control**.
 
 ### Way of working:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/2d2439c3-9b45-4245-a2b2-3e791e8ee7dd)
 
-Argumento: 
+- Respecto a este Alpha consideramos que estamos en el estado *In Use*, ya que la forma que se tenia de trabajo cumple con los puntos de este estado pero el último punto no se tomó en cuenta porque se trabajaba sobre una misma maquina en vez de que todos pudieran trabajar sobre la propia.
 
 ### Team:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5857be70-317a-4d5e-acb6-8181c7b53e56)
 
-Argumento: .....
+- Respecto a este Alpha consideramos que estamos en el estado *Performing*, ya que al menos se cumple con la mayoría de los puntos, pero la forma de trabajo era hacer que funcionara el software sin importar las circunstancias por lo que el **Rework and Backtracking Minimized** y **Waste continuously eliminated** no lo llegabamos a cumplir.
 
 ### Requirements:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/3f207600-2300-497e-961e-d5702616a854)
 
-Argumento: .....
+- Respecto a este Alpha consideramos que estamos en el estado *Acceptable*, debido que los puntos de este estado se cumplen menos **Change under control** porque no se tuvo en cuenta cambios a futuro en el sistema.
 
 # Alphas más importantes:
 
