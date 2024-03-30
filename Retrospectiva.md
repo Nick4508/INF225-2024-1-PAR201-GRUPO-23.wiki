@@ -1,4 +1,5 @@
-*En base al proyecto del semestre pasado, los estados identificados para cada Alpha's son los siguientes:*
+# Estados de los Alphas
+* En base al proyecto del semestre pasado, los estados identificados para cada Alphas son los siguientes:*
 
 ### StakeHolder:
 
@@ -6,41 +7,41 @@
 
 - Respecto a este Alpha consideramos que estamos en el estado *Satisfied For Deployment*, ya que la retroalimentación obtenida en base a lo que se estipuló en las entregas del proyecto es correcta, en cambio faltan aspectos para cumplir con **System Ready For Deployment** como lo son la seguridad del Software y el manejo de los datos sensibles que se puedan obtener de este.
 
-## Opportunity:
+### Opportunity:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/947f1037-5616-46ed-b8f6-631911f27257)
 
 - Respecto a este Alpha consideramos que estamos en el estado *Benefit Accrued*, ya que la solución entregada cumplió con todo lo demás solo que para considerar **ROI acceptable** como un objetivo cumplido es necesario desplegar y poner en producción el proyecto en su totalidad.
 
-## Software System:
+### Software System:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/0be1f7ef-bddb-4eee-8c6c-1f38584f987a)
 
-## Work:
+### Work:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5ab66053-fc8e-4baf-8e29-50e533856a12)
 
 Argumento: .....
 
-## Way of working:
+### Way of working:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/2d2439c3-9b45-4245-a2b2-3e791e8ee7dd)
 
 Argumento: 
 
-## Team:
+### Team:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5857be70-317a-4d5e-acb6-8181c7b53e56)
 
 Argumento: .....
 
-## Requirements:
+### Requirements:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/3f207600-2300-497e-961e-d5702616a854)
 
 Argumento: .....
 
-
+# Alphas más importantes:
 
 
 requirements: implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
@@ -50,7 +51,8 @@ WOW:Para pasar al siguiente estado es necesario configurar los sistemas y herram
 en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible
 superar los dos puntos que faltan del estado "In Use"
 
-Riesgo:
+# Riesgo:
+
 Tecnologico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
 objetivo que se ve afectado es el retomar el desarrollo del sistema.
 -impacto: alto. -> Si no se sabe bien la tecnologia no se podrá implementar el proyecto
