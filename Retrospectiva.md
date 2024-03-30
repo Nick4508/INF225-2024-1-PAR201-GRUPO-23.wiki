@@ -10,7 +10,7 @@ Argumento: Pese a que el proyecto esté implementado, aún no puede ser desplega
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/947f1037-5616-46ed-b8f6-631911f27257)
 
-Argumento: Ya que el proyecto no ha sido desplegado no sabemos el ROI respectivo.
+- Respecto a este Alpha consideramos que estamos *Benefit Accrued*, ya que la solución entregada cumplió con todo lo demás solo que para considerar **ROI acceptable** como un objetivo cumplido es necesario desplegar y poner en producción el proyecto en su totalidad.
 
 ## Software System:
 
