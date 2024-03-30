@@ -4,13 +4,13 @@
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/af9b9fd5-6b6f-4d8a-ac17-315a5c5069d3)
 
-Argumento: Pese a que el proyecto esté implementado, aún no puede ser desplegado debido a que hay errores de funcionamiento muy especificos en los que el programa puede fallar.
+- Respecto a este Alpha consideramos que estamos en el estado *Satisfied For Deployment*, ya que la retroalimentación obtenida en base a lo que se estipuló en las entregas del proyecto es correcta, en cambio faltan aspectos para cumplir con **System Ready For Deployment** como lo son la seguridad del Software y el manejo de los datos sensibles que se puedan obtener de este.
 
 ## Opportunity:
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/947f1037-5616-46ed-b8f6-631911f27257)
 
-- Respecto a este Alpha consideramos que estamos *Benefit Accrued*, ya que la solución entregada cumplió con todo lo demás solo que para considerar **ROI acceptable** como un objetivo cumplido es necesario desplegar y poner en producción el proyecto en su totalidad.
+- Respecto a este Alpha consideramos que estamos en el estado *Benefit Accrued*, ya que la solución entregada cumplió con todo lo demás solo que para considerar **ROI acceptable** como un objetivo cumplido es necesario desplegar y poner en producción el proyecto en su totalidad.
 
 ## Software System:
 
