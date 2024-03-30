@@ -51,11 +51,11 @@ WOW:Para pasar al siguiente estado es necesario configurar los sistemas y herram
 en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible
 superar los dos puntos que faltan del estado "In Use"
 
-# Riesgo:
+# Riesgos Identificados:
 
 Tecnologico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
 objetivo que se ve afectado es el retomar el desarrollo del sistema.
--impacto: alto. -> Si no se sabe bien la tecnologia no se podrá implementar el proyecto
+-impacto: alto. &rarr; Si no se sabe bien la tecnologia no se podrá implementar el proyecto
 -probabilidad: media ->	Porque existen problemas con la compatibilidad del sistema que son facilmente abordables
 -medidas de mitigacion: Prevención -> implementar Docker que hará que el sistema sea compatible para todos.
 -estado del riesgo: Activo y no mitigado. -> Porque se es consciente de que puede pasar pero no se ha hecho nada para solucionarlo.
