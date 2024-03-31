@@ -55,21 +55,21 @@ superar los dos puntos que faltan.
 
 # Riesgos Identificados
 
-Tecnológico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
+### Tecnológico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
 objetivo que se ve afectado es el retomar el desarrollo del sistema.
 * Impacto: alto. &rarr; Si no se sabe bien la tecnología no se podrá implementar el proyecto
 * Probabilidad: media &rarr; Porque existen problemas con la compatibilidad del sistema que son fácilmente abordables
 * Medida de mitigación: Prevención &rarr; implementar Docker que hará que el sistema sea compatible para todos.
 * Estado del riesgo: Activo y no mitigado. &rarr; Porque se es consciente de que puede pasar pero no se ha hecho nada para solucionarlo.
 
-Calidad: Son los defectos y faltas de pruebas realizadas al código que llegan a afectar el sistema. El objetivo
+Calidad: Posibles defectos y faltas de pruebas realizadas al código que llegan a afectar el sistema. El objetivo
 que afecta es entregar el mejor software posible.
 * Impacto : Medio &rarr; Porque no se han realizado todos los testeos posibles que aseguren la calidad del software.
 * Probabilidad : Alta &rarr;  Dado que las pruebas pueden arrojar errores que afectan el software.
 * Medida de mitigación: Prevención &rarr; Al crear software nuevo, realizar pruebas inmediatas que lleguen a asegurar la calidad de este.
 * Estado del Riesgo: Activo y no mitigado &rarr; Cuando se realizó el proyecto no se tomó en cuenta del todo la calidad.
 
-Gestión de Proyectos: Son la falta de coordinación y experiencia que afectan el correcto desarrollo del software.
+Gestión de Proyectos: Falta de coordinación y experiencia que afectan el correcto desarrollo del software.
 el objetivo que afecta es el poder trabajar en equipo correctamente.
 * Impacto : Bajo &rarr; Ya que el proyecto se puede llevar a cabo incluyendo este riesgo.
 * Probabilidad : Media &rarr; Es fácil que hayan dificultades en el trabajo conjunto del proyecto.
