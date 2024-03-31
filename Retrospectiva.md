@@ -76,6 +76,6 @@ Falta de coordinación y experiencia que afectan el correcto desarrollo del soft
 * Estado del Riesgo: Activo y mitigado &rarr; Se es consciente del riesgo y se han diseñado planes para trabajar.
 
 Los riesgos estan ordenados de la siguiente manera:
-Tecnologico &rarr; Riesgo critico significativo.
-Calidad &rarr; Riesgo Significativo pero Manejable.
-Gestión de Proyectos &rarr; Riesgo de menor importancia pero que puede ocurrir.
+* Tecnologico &rarr; Riesgo critico significativo.
+* Calidad &rarr; Riesgo Significativo pero Manejable.
+* Gestión de Proyectos &rarr; Riesgo de menor importancia pero que puede ocurrir.
