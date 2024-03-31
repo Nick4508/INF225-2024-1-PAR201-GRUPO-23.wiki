@@ -55,7 +55,8 @@ superar los dos puntos que faltan.
 
 # Riesgos Identificados
 
-### Tecnológico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
+### Tecnológico: 
+Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
 objetivo que se ve afectado es el retomar el desarrollo del sistema.
 * Impacto: alto. &rarr; Si no se sabe bien la tecnología no se podrá implementar el proyecto
 * Probabilidad: media &rarr; Porque existen problemas con la compatibilidad del sistema que son fácilmente abordables
