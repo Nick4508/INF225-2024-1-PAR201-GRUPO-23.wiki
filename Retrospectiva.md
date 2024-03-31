@@ -74,6 +74,7 @@ Falta de coordinación y experiencia que afectan el correcto desarrollo del soft
 * Probabilidad : Media &rarr; Es fácil que hayan dificultades en el trabajo conjunto del proyecto.
 * Medidas de mitigación: Reducción de la Probabilidad &rarr; Ya que se tendrá un plan establecido de trabajo.
 * Estado del Riesgo: Activo y mitigado &rarr; Se es consciente del riesgo y se han diseñado planes para trabajar.
+
 Los riesgos estan ordenados de la siguiente manera:
 * Tecnologico &rarr; Riesgo critico significativo.
 * Calidad &rarr; Riesgo significativo pero manejable.
