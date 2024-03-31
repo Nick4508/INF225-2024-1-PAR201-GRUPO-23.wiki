@@ -46,12 +46,11 @@
 # Alphas más importantes
 
 
-* Requirements: Implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
-en pequeñas tareas para luego poder amoldarlos al proyecto.
+### Requirements 
+Implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse en pequeñas tareas para luego poder amoldarlos al proyecto.
 
-* Way of working: Para pasar al siguiente estado es necesario configurar los sistemas y herramientas a utilizar
-en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible
-superar los dos puntos que faltan.
+### Way of working
+Para pasar al siguiente estado es necesario configurar los sistemas y herramientas a utilizar en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible superar los dos puntos que faltan.
 
 # Riesgos Identificados
 
