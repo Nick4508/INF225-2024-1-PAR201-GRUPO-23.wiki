@@ -1,3 +1,3 @@
 
-* [Entrega 1](Retrospectiva)
+* [Entrega 1](Retrospectiva)(Alphas mas importantes)
 
