@@ -1,5 +1,5 @@
 # Estados de los Alphas
-* En base al proyecto del semestre pasado, los estados identificados para cada Alphas son los siguientes:*
+* En base al proyecto del semestre pasado, los estados identificados para cada Alphas son los siguientes:
 
 ### StakeHolder:
 
