@@ -43,7 +43,7 @@
 
 - Respecto a este Alpha consideramos que estamos en el estado *Acceptable*, debido que los puntos de este estado se cumplen menos **Change under control** porque no se tuvo en cuenta cambios a futuro en el sistema.
 
-# Alphas más importantes:
+# Alphas más importantes
 
 
 * Requirements: Implementar un sistema de trabajo donde los requisitos nuevos puedan trabajarse
@@ -53,21 +53,21 @@ en pequeñas tareas para luego poder amoldarlos al proyecto.
 en ambientes propios y no trabajarlos sobre una misma maquina. Con esto es posible
 superar los dos puntos que faltan.
 
-# Riesgos Identificados:
+# Riesgos Identificados
 
 Tecnologico: Incluye la falta de experiencia con las tecnologias implementadas como lo son el stack MERN,el
 objetivo que se ve afectado es el retomar el desarrollo del sistema.
--impacto: alto. &rarr; Si no se sabe bien la tecnologia no se podrá implementar el proyecto
--probabilidad: media ->	Porque existen problemas con la compatibilidad del sistema que son facilmente abordables
--medidas de mitigacion: Prevención -> implementar Docker que hará que el sistema sea compatible para todos.
--estado del riesgo: Activo y no mitigado. -> Porque se es consciente de que puede pasar pero no se ha hecho nada para solucionarlo.
+* Impacto: alto. &rarr; Si no se sabe bien la tecnologia no se podrá implementar el proyecto
+* Probabilidad: media ->	Porque existen problemas con la compatibilidad del sistema que son facilmente abordables
+* Medidas de mitigacion: Prevención -> implementar Docker que hará que el sistema sea compatible para todos.
+* Estado del riesgo: Activo y no mitigado. -> Porque se es consciente de que puede pasar pero no se ha hecho nada para solucionarlo.
 
 Calidad: Son los defectos y faltas de pruebas realizadas al codigo que llegan a afectar el sistema. El objetivo
 que afecta es entregar el mejor software posible.
--impacto : medio -> Porque no se han realizado todos los testeos posibles que aseguren la calidad del software.
--probabilidad : alta ->  Dado que las pruebas pueden arrojar errores que afectan el softaware.
--Medidas de mitigacion: Prevencion -> Al crear software nuevo, realizar pruebas inmediatas que lleguen a asegurar la calidad de este.
--Estado del Riesgo:Activo y no mitigado -> Cuando se realizó el proyecto no se tomó en cuenta del todo la calidad.
+* Impacto : medio -> Porque no se han realizado todos los testeos posibles que aseguren la calidad del software.
+* Probabilidad : alta ->  Dado que las pruebas pueden arrojar errores que afectan el softaware.
+* Medidas de mitigacion: Prevencion -> Al crear software nuevo, realizar pruebas inmediatas que lleguen a asegurar la calidad de este.
+* Estado del Riesgo:Activo y no mitigado -> Cuando se realizó el proyecto no se tomó en cuenta del todo la calidad.
 
 Gestión de Proyectos: Son la falta de coordinación y experiencia que afectan el correcto desarrollo del software.
 el objetivo que afecta es el poder trabajar en equipo correctamente.
