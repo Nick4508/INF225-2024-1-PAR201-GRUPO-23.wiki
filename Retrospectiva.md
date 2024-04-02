@@ -35,7 +35,7 @@
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/5857be70-317a-4d5e-acb6-8181c7b53e56)
 
-- Respecto a este Alpha consideramos que estamos en el estado *Performing*, ya que al menos se cumple con la mayoría de los puntos, pero la forma de trabajo era hacer que funcionara el software sin importar las circunstancias por lo que el **Rework and Backtracking Minimized** y **Waste continuously eliminated** no lo llegabamos a cumplir.
+- Respecto a este Alpha consideramos que estamos en el estado *Performing*, ya que al menos se cumple con la mayoría de los puntos, pero la forma de trabajo era hacer que funcionara el software sin importar las circunstancias, por lo que el **Rework and Backtracking Minimized** y **Waste continuously eliminated** no lo llegabamos a cumplir.
 
 ### Requirements
 
