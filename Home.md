@@ -11,6 +11,7 @@
 Fueron considerados ya que son quienes interactuarán con el software.
 * Jefe de Unidad
 * Secretaria de unidad
+* Médico radiologo
 * TENS
 * Tecnólogo médico
 * Pacientes
