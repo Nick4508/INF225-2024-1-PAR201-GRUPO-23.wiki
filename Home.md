@@ -8,7 +8,7 @@
 * [Modelo de dominio](Modelo-de-dominio)
 ### Actores principales para nuevos requerimientos
 
-Fueron considerados ya que son quienes interactuaran con el software.
+Fueron considerados ya que son quienes interactuarán con el software.
 * Jefe de Unidad
 * Secretaria de unidad
 * TENS
