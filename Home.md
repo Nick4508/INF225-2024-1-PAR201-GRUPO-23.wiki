@@ -6,6 +6,7 @@
 ## Hito 2
 * [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto)
 * [Diagrama de contexto](Diagrama-de-contexto)
+* [Modelo de dominio](Modelo-de-dominio)
 ### Actores principales para nuevos requerimientos
 
 Fueron considerados ya que son quienes interactuaran con el software.
