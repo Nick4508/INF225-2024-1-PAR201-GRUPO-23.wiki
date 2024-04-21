@@ -6,9 +6,7 @@
 ## Hito 2
 * [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto-(falta-criterios))
 
-### Actores principales
-
-Para estos nuevos requerimientos los actores relevantes son:
+### Actores principales para nuevos requerimientos
 
 Personal administrativo y médico.
 * Jefe de Unidad
