@@ -5,6 +5,7 @@ Falto agregar:
 * Alergias
 * Tramos de fonasa
 * Medico que lo deriva
-* Dirección y teléfono
+* Dirección
 
-![Modelo de dominio](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/93613391/52e4e870-90da-4887-9158-57cec5d3b8d7)
+
+![Modelo de dominio](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/93613391/c4a26829-9539-42ae-9a5a-b2502f8de465)
