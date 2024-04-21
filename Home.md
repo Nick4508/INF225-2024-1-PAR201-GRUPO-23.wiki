@@ -4,7 +4,7 @@
 * [Alphas más importantes](Retrospectiva#alphas-más-importantes)
 * [Riesgos identificados](Retrospectiva#riesgos-identificados)
 ## Hito 2
-* [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto-(falta-criterios))
+* [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto)
 
 ### Actores principales para nuevos requerimientos
 
