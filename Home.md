@@ -8,11 +8,9 @@
 
 ### Actores principales para nuevos requerimientos
 
-Personal administrativo y médico.
+Fueron considerados ya que son quienes interactuaran con el software.
 * Jefe de Unidad
 * Secretaria de unidad
 * TENS
 * Tecnólogo médico
 * Pacientes
-
-Estos son considerados ya que ellos tendrán la opción de interactuar directamente con el software.
