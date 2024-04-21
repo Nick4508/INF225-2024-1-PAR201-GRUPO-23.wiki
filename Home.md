@@ -6,14 +6,13 @@
 ## Hito 2
 * [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto-(falta-criterios))
 * Actores principales
+
 Para estos nuevos requerimientos los actores relevantes son:
 
 ### Personal administrativo y médico:
--Jefe de Unidad
-
--Secretaria de unidad
-
--TENS/Tecnólogo médico de la unidad
+* Jefe de Unidad
+* Secretaria de unidad
+* TENS/Tecnólogo médico de la unidad
 ### Pacientes
 
 Esto es considerado ya que ellos tendrán la opción de interactuar directamente con el software
