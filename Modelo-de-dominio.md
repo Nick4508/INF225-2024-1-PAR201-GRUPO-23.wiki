@@ -1,4 +1,5 @@
 Este es el modelo de dominio de los nuevos requerimientos, somos conscientes de los atributos nuevos para el paciente pero por simplicidad decidimos no agregarlos al modelo.
+
 Falto agregar:
 * Fecha de nacimiento
 * Alergias
