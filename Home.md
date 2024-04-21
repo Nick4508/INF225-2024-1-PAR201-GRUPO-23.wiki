@@ -7,6 +7,7 @@
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Procesos](Proceso-descrito-por-el-cliente)
+* [HU N°4 incorporada a la plataforma](HU-N4)
 ### Actores principales para nuevos requerimientos
 
 Fueron considerados ya que son quienes interactuarán con el software.
