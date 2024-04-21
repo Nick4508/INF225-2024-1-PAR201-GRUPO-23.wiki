@@ -6,6 +6,7 @@
 * [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
+* [Procesos](Proceso-descrito-por-el-cliente)
 ### Actores principales para nuevos requerimientos
 
 Fueron considerados ya que son quienes interactuarán con el software.
