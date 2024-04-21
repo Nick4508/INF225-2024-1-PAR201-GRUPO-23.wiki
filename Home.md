@@ -5,7 +5,7 @@
 * [Riesgos identificados](Retrospectiva#riesgos-identificados)
 ## Hito 2
 * [Objetivos y criterios](Objetivos-y-criterios-del-éxito-del-proyecto)
-
+* [Diagrama de contexto](Diagrama-de-contexto)
 ### Actores principales para nuevos requerimientos
 
 Fueron considerados ya que son quienes interactuaran con el software.
