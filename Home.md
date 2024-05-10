@@ -17,3 +17,5 @@ Fueron considerados ya que son quienes interactuarán con el software.
 * TENS
 * Tecnólogo médico
 * Pacientes
+
+## Hito 3
