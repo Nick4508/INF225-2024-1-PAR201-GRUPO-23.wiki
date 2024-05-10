@@ -1,4 +1,5 @@
 ### Editar datos del perfil
+Se planteó una solución para actualizar los datos de un perfil.
 
 * Podemos notar que es posible visualizar un perfil con ciertos valores.
 
