@@ -13,6 +13,6 @@ Las pruebas unitarias implementadas se encuentran en el siguiente archivo.
 Se implementaron dos clases de pruebas, la primera clase tiene una prueba para crear un usuario y otra para obtener una lista de usuarios. La segunda clase, contiene pruebas para crear una reserva y otra para obtener una lista de reservas totales donde se verifica que esta sea una lista. 
 Se utilizaron tres tipos de métodos de afirmación, "assertEqual", "assertNotIsInstance", "assertIsInstance".
 
-Los resultados obtenidos fueron los siguientes.
+Los resultados obtenidos fueron los siguientes, las pruebas que no aparecen fueron exitosas.
 
 ![PU](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/05d1a49f-5706-4719-814f-6820ea400367)
