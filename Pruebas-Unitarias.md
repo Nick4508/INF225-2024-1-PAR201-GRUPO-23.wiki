@@ -15,4 +15,6 @@ Se utilizaron tres tipos de métodos de afirmación, "assertEqual", "assertNotIs
 
 Los resultados obtenidos fueron los siguientes, las pruebas que no aparecen fueron exitosas.
 
+Falta colocar tabla !!!!!!!!!!!!!!
+
 ![PU](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/05d1a49f-5706-4719-814f-6820ea400367)
