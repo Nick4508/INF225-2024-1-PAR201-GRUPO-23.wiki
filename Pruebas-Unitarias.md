@@ -3,7 +3,7 @@ Las pruebas unitarias implementadas se encuentran en el siguiente archivo.
 [Código de las pruebas unitarias](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/blob/main/test.py)
 
 
-* Además de utilizar unittest, se utilizaron las pruebas que permite Django, para ejecutarlo, basta con estar en la carpeta del proyecto y escribir en consola "python manage.py test.
+* Además de utilizar unittest, se utilizaron las pruebas que permite Django, para ejecutarlo, basta con estar en la carpeta del proyecto y escribir en consola "python manage.py test".
 
 * Por como se ejecutan las pruebas en Django no pudimos incorporarlas a la carpeta de /test, por lo que solo se encuentran los resultados.
 
