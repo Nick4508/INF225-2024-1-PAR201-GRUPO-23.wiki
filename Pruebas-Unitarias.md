@@ -23,3 +23,4 @@ Falta colocar tabla !!!!!!!!!!!!!!
 ### Tablas de los test
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/93613391/12e4e5ce-e4bb-40df-b82c-51e2f7ef663f)
 
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/4eb25a92-8bf0-45f5-b1df-d23761fe4e87)
