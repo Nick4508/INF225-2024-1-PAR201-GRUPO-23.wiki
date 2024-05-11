@@ -8,4 +8,5 @@ Falto agregar:
 * Dirección
 
 
-![Modelo de dominio](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/93613391/c4a26829-9539-42ae-9a5a-b2502f8de465)
+
+![Modelo de dominio](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/93613391/9d536dbf-beb0-469b-a58a-b86780c75802)
