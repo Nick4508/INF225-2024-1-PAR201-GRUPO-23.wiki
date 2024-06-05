@@ -20,6 +20,9 @@ Fueron considerados ya que son quienes interactuarán con el software.
 
 ## Hito 3
 * [HU N°6 incorporada a la plataforma](HU-N6)
-* [Pruebas Unitarias](Pruebas-Unitarias)
+* 
 
 ## Hito 4
+* [Concerns indentificados](Concerns-identificados)
+*
+*
