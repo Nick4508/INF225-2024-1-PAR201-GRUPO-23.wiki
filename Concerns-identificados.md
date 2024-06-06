@@ -13,7 +13,7 @@ horarios.
 
 * Concern 2: Integridad y Seguridad de los Datos:
 
-Concern: La seguridad de la información médica y de los datos personales de los pacientes es 
+La seguridad de la información médica y de los datos personales de los pacientes es 
 crítica.
 Atributo de Calidad Impactado: Seguridad.
 Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimiento normativo, 
@@ -22,7 +22,7 @@ tales como, controles de acceso estrictos y auditorías regulares.
 
 * Concern 3: Escalabilidad para Crecimiento Futuro:
 
-Concern: La capacidad del sistema para manejar un aumento en la cantidad de pacientes y 
+La capacidad del sistema para manejar un aumento en la cantidad de pacientes y 
 servicios en el futuro.
 Atributo de Calidad Impactado: Escalabilidad.
 Decisión de Arquitectura: Diseñar una arquitectura escalable que permita añadir más recursos 
