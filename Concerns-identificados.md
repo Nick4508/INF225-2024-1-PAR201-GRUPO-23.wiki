@@ -5,7 +5,7 @@ y el horario de colación limita la cantidad de citas disponibles.
 
 Atributo de Calidad Impactado: Capacidad y Eficiencia.
 
-Decisión de Arquitectura: Desarrollar un sistema de programación de citas que tenga en cuenta 
+* Decisión de Arquitectura: Desarrollar un sistema de programación de citas que tenga en cuenta 
 los tiempos de calibración y colación, así como la capacidad del equipo y la disponibilidad del 
 personal, quizás mediante el uso de técnicas de inteligencia artificial para la optimización de 
 horarios.
