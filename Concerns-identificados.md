@@ -9,7 +9,7 @@ Decisión de Arquitectura: Desarrollar un sistema de programación de citas que 
 los tiempos de calibración y colación, así como la capacidad del equipo y la disponibilidad del 
 personal.
 
-### Trade offs C1
+### Trade offs Concern 1
 
 ## Concern 2 - Integridad y Seguridad de los Datos
 
@@ -21,6 +21,7 @@ Atributo de Calidad Impactado: Seguridad.
 Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimiento normativo, 
 tales como, controles de acceso estrictos y auditorías regulares.
 
+### Trade offs Concern 2
 
 ## Concern 3 - Escalabilidad para Crecimiento Futuro
 
@@ -32,3 +33,5 @@ Atributo de Calidad Impactado: Escalabilidad.
 Decisión de Arquitectura: Diseñar una arquitectura escalable que permita añadir más recursos 
 (servidores, almacenamiento) sin afectar el rendimiento del sistema, utilizando tecnologías de
  microservicios.
+
+### Trade offs Concern 3
