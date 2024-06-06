@@ -1,6 +1,6 @@
 Capacidad y Programación de Citas:
 
-Concern: La necesidad de programar citas considerando el tiempo de calibración de los equipos 
+* Concern: La necesidad de programar citas considerando el tiempo de calibración de los equipos 
 y el horario de colación limita la cantidad de citas disponibles.
 
 Atributo de Calidad Impactado: Capacidad y Eficiencia.
