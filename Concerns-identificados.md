@@ -49,3 +49,10 @@ Decisión de Arquitectura: Diseñar una arquitectura escalable que permita añad
  microservicios.
 
 ### Trade offs Concern 3
+Escalabilidad v/s Complejidad inicial 
+- Un sistema altamente escalable desde el comienzo puede ser complejo y costoso.
+
+- Un diseño más simple y menos escalable puede ser más fácil y rápido de implementar, pero no seria capaz de soportar el crecimiento en un futuro.
+
+### Riesgos Concern 3
+- Un sistema que no sea escalable podría tener problemas de rendimiento al momento que la demanda aumente.
