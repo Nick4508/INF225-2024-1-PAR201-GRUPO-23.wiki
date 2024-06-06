@@ -10,8 +10,7 @@ los tiempos de calibración y colación, así como la capacidad del equipo y la 
 personal.
 
 ### Trade offs Concern 1
-
-* Flexibilidad v/s Simplicidad
+Flexibilidad v/s Simplicidad
 - Podemos implementar un sistema flexible, para ajustar las citas dinámicamente según una necesidad en particular (tiempos de los equipos, tiempos colación, disponibilidad de personal) pero es posible que aumente la complejidad del sistema. 
 
 - Un sistema mas simple puede ser mas fácil de implementar y mantener pero no seria capaz de ajustarse a los cambios del día a día.
