@@ -15,6 +15,8 @@ Flexibilidad v/s Simplicidad
 
 - Un sistema más simple puede ser más fácil de implementar y mantener pero no seria capaz de ajustarse a los cambios del día a día.
 
+### Riesgos Concern 1
+
 ## Concern 2 - Integridad y Seguridad de los Datos
 
 Descripción: La seguridad de la información médica y de los datos personales de los pacientes es 
