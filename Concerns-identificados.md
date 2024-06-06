@@ -1,4 +1,4 @@
-### Concern 1 - Capacidad y Programación de Citas
+## Concern 1 - Capacidad y Programación de Citas
 
 Descripción: La necesidad de programar citas considerando el tiempo de calibración de los equipos 
 y el horario de colación limita la cantidad de citas disponibles.
@@ -9,8 +9,9 @@ Decisión de Arquitectura: Desarrollar un sistema de programación de citas que 
 los tiempos de calibración y colación, así como la capacidad del equipo y la disponibilidad del 
 personal.
 
+### Trade offs C1
 
-### Concern 2 - Integridad y Seguridad de los Datos
+## Concern 2 - Integridad y Seguridad de los Datos
 
 Descripción: La seguridad de la información médica y de los datos personales de los pacientes es 
 crítica.
