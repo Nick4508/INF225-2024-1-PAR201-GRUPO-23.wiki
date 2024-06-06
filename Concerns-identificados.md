@@ -1,4 +1,5 @@
 * Concern 1: Capacidad y Programación de Citas:
+
 Atributo de Calidad Impactado: Capacidad y Eficiencia.
 
 La necesidad de programar citas considerando el tiempo de calibración de los equipos 
@@ -11,6 +12,7 @@ horarios.
 
 
 * Concern 2: Integridad y Seguridad de los Datos:
+
 Atributo de Calidad Impactado: Seguridad.
 
 La seguridad de la información médica y de los datos personales de los pacientes es 
@@ -21,6 +23,7 @@ tales como, controles de acceso estrictos y auditorías regulares.
 
 
 * Concern 3: Escalabilidad para Crecimiento Futuro:
+
 Atributo de Calidad Impactado: Escalabilidad.
 
 La capacidad del sistema para manejar un aumento en la cantidad de pacientes y 
