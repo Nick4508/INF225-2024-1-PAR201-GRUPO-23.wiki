@@ -16,6 +16,7 @@ Flexibilidad v/s Simplicidad
 - Un sistema más simple puede ser más fácil de implementar y mantener pero no seria capaz de ajustarse a los cambios del día a día.
 
 ### Riesgos Concern 1
+- El que no sea flexible puede llevar problemas al momento de programar citas, generando insatisfacción en los clientes y problemas de organización.
 
 ## Concern 2 - Integridad y Seguridad de los Datos
 
