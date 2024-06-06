@@ -1,3 +1,4 @@
+### Concern 1
 * Concern 1: Capacidad y Programación de Citas
 
 Descripción: La necesidad de programar citas considerando el tiempo de calibración de los equipos 
