@@ -13,7 +13,7 @@ personal.
 Flexibilidad v/s Simplicidad
 - Podemos implementar un sistema flexible, para ajustar las citas dinámicamente según una necesidad en particular (tiempos de los equipos, tiempos colación, disponibilidad de personal) pero es posible que aumente la complejidad del sistema. 
 
-- Un sistema mas simple puede ser mas fácil de implementar y mantener pero no seria capaz de ajustarse a los cambios del día a día.
+- Un sistema más simple puede ser más fácil de implementar y mantener pero no seria capaz de ajustarse a los cambios del día a día.
 
 ## Concern 2 - Integridad y Seguridad de los Datos
 
