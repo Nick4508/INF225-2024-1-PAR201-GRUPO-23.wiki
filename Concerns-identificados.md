@@ -29,6 +29,13 @@ Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimie
 tales como, controles de acceso estrictos y auditorías regulares.
 
 ### Trade offs Concern 2
+Costo v/s Seguridad
+- Un alto nivel de seguridad puede ser costoso de implementar y necesitaría una gran inversión.
+
+- Reducir costos implica comprometer aspectos con respecto a la seguridad.
+
+### Riesgos Concern 2
+- Los problemas de seguridad podrían causar la pérdida de clientes debido a la falta de confianza en los datos o a problemas legales.
 
 ## Concern 3 - Escalabilidad para Crecimiento Futuro
 
