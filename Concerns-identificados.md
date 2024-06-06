@@ -15,7 +15,9 @@ horarios.
 
 La seguridad de la información médica y de los datos personales de los pacientes es 
 crítica.
+
 Atributo de Calidad Impactado: Seguridad.
+
 Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimiento normativo, 
 tales como, controles de acceso estrictos y auditorías regulares.
 
@@ -24,7 +26,9 @@ tales como, controles de acceso estrictos y auditorías regulares.
 
 La capacidad del sistema para manejar un aumento en la cantidad de pacientes y 
 servicios en el futuro.
+
 Atributo de Calidad Impactado: Escalabilidad.
+
 Decisión de Arquitectura: Diseñar una arquitectura escalable que permita añadir más recursos 
 (servidores, almacenamiento) sin afectar el rendimiento del sistema, utilizando tecnologías en 
 la nube y microservicios.
