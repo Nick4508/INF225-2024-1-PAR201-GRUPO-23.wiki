@@ -1,4 +1,4 @@
-* Concern 1: Capacidad y Programación de Citas:
+* Concern 1: Capacidad y Programación de Citas
 
 Descripción: La necesidad de programar citas considerando el tiempo de calibración de los equipos 
 y el horario de colación limita la cantidad de citas disponibles.
@@ -10,7 +10,7 @@ los tiempos de calibración y colación, así como la capacidad del equipo y la 
 personal.
 
 
-* Concern 2: Integridad y Seguridad de los Datos:
+* Concern 2: Integridad y Seguridad de los Datos
 
 Descripción: La seguridad de la información médica y de los datos personales de los pacientes es 
 crítica.
@@ -21,7 +21,7 @@ Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimie
 tales como, controles de acceso estrictos y auditorías regulares.
 
 
-* Concern 3: Escalabilidad para Crecimiento Futuro:
+* Concern 3: Escalabilidad para Crecimiento Futuro
 
 Descripción: La capacidad del sistema para manejar un aumento en la cantidad de pacientes y 
 servicios en el futuro.
