@@ -24,5 +24,4 @@ Fueron considerados ya que son quienes interactuarán con el software.
 
 ## Hito 4
 * [Concerns indentificados](Concerns-identificados)
-*
-*
+* [Iteración de HU's](Iteracion de HU's)
