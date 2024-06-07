@@ -23,5 +23,5 @@ Fueron considerados ya que son quienes interactuarán con el software.
 * [Pruebas unitarias](Pruebas-unitarias)
 
 ## Hito 4
-* [Concerns indentificados](Concerns-identificados)
+* [Concerns identificados](Concerns-identificados)
 * [Iteración de HU's](Iteracion de HU's)
