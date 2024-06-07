@@ -9,7 +9,7 @@ Decisión de Arquitectura: Desarrollar un sistema de programación de citas que 
 los tiempos de calibración y colación, así como la capacidad del equipo y la disponibilidad del 
 personal.
 
-Como se aborda: Logramos abordar la programación de citas de forma correcta 
+Como se aborda:
 
 ### Trade offs Concern 1
 Flexibilidad v/s Simplicidad
