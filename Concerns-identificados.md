@@ -9,7 +9,7 @@ Decisión de Arquitectura: Desarrollar un sistema de programación de citas que 
 los tiempos de calibración y colación, así como la capacidad del equipo y la disponibilidad del 
 personal.
 
-Como se aborda:
+Como se aborda: Se implementó la disponibilidad de horas según los tiempos de las maquinas con las cuales se trabajan, y los tiempos de colación, en caso que los tiempos cambien a los definido inicialmente, no funcionará correctamente.
 
 ### Trade offs Concern 1
 Flexibilidad v/s Simplicidad
@@ -30,7 +30,7 @@ Atributo de Calidad Impactado: Seguridad.
 Decisión de Arquitectura: Implementar robustas medidas de seguridad y cumplimiento normativo, 
 tales como, controles de acceso estrictos y auditorías regulares.
 
-Como se aborda: 
+Como se aborda: Implementamos el uso de una base de datos la cual encripta las contraseñas, en el caso de ser necesario más seguridad, habría que implementar otros métodos de proteccion de datos.
 
 ### Trade offs Concern 2
 Costo v/s Seguridad
@@ -51,7 +51,7 @@ Atributo de Calidad Impactado: Escalabilidad.
 Decisión de Arquitectura: Diseñar una arquitectura escalable que permita añadir más recursos 
 (servidores, almacenamiento) sin afectar el rendimiento del sistema, utilizando tecnologías de microservicios.
 
-Como se aborda: 
+Como se aborda: Se utilizó un framework de gran capacidad y escalable en un futuro.
 
 ### Trade offs Concern 3
 Escalabilidad v/s Complejidad inicial 
