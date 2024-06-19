@@ -14,3 +14,10 @@ Solución aplicada
 El segundo error, el cual tiene un impacto en el mantenimiento del sistema, ya que si se requiere hacer un cambio, se deberá hacer el cambio en todas las ocurrencias, por lo que la solución es aplicar una constante para hacer la referencia correspondiente, de esta forma solo hay que aplicar el cambio si es necesario en un solo lugar.
 
 ![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/663355c8-2e76-4174-9465-750c159e2ce7)
+
+Solución aplicada
+
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/895e5b74-7a4c-4134-9114-573e2dce8d39)
+
+![image](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/87086881/63e6c3d7-69ef-4245-ada4-c53504788434)
+
