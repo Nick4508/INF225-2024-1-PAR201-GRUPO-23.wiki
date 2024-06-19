@@ -25,3 +25,8 @@ Fueron considerados ya que son quienes interactuarán con el software.
 ## Hito 4
 * [Concerns identificados](Concerns-identificados)
 * [Iteración de HU's](Iteración-de-HU's)
+
+## Hito 5
+* [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
+* [Mejoramiento de HU](Mejoramiento-de-HU)
+* [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga)
