@@ -1,4 +1,5 @@
 Primer error que se considerará es el siguiente, el cual tiene un gran impacto en la seguridad del sistema ya que según el programa, las keys de Django no deben ser reveladas.
+
 La solución sugerida es quitar la key del código fuente y colocar una key secreta para no tener problemas de seguridad.
 Por lo que se abordará de la forma mencionada.
 
