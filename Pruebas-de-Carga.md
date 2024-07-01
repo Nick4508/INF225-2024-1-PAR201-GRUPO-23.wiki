@@ -1,0 +1,6 @@
+![WhatsApp Image 2024-06-30 at 17 48 15](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/3f1cfeb6-a166-4c16-9e79-83374286d6e8)
+![WhatsApp Image 2024-06-30 at 17 48 25](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/6f981af2-88c0-431a-abfa-b3030273a9d6)
+![WhatsApp Image 2024-06-30 at 17 48 38](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/5d4bb847-a1bb-43f6-b628-d5e66e843370)
+![WhatsApp Image 2024-06-30 at 17 52 45](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/1c7b0328-8fec-405d-919b-46e5cb34c578)
+![WhatsApp Image 2024-06-30 at 17 52 45 (1)](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/7f7fc872-3e35-430b-acf1-23442a665687)
+![WhatsApp Image 2024-06-30 at 17 52 45 (2)](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/31caa9fb-a5a5-4303-ab1f-068b1cdd552a)
