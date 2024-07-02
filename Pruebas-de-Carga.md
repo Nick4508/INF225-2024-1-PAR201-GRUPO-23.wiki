@@ -58,3 +58,28 @@ El sistema bajo prueba muestra una alta variabilidad en los tiempos de respuesta
 - Investigar y mitigar las causas de los tiempos de respuesta extremadamente altos.
 - Realizar más pruebas para identificar posibles cuellos de botella o problemas de rendimiento bajo diferentes condiciones de carga.
 - Optimizar el sistema para reducir la variabilidad en los tiempos de respuesta y mejorar la consistencia.
+
+![8](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/6b582f12-b44d-4645-b5a6-51791aef5fd4)
+
+El gráfico muestra que la mayoría de las pruebas fueron exitosas, con alrededor de 160 resultados exitosos frente a unos 70-80 fallidos. Esto sugiere que el sistema bajo prueba está funcionando correctamente en la mayoría de los casos, pero hay una cantidad notable de fallos que debe ser investigada.
+![9](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/ddf7ae3d-2928-43a8-b806-397c52ffa8d2)
+Esto nos respalda lo anteriormente dicho.
+
+
+
+![10](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/02abfb57-9bc3-4505-b37c-14154eb815ec)
+
+Este gráfico nos muestra lo siguiente:
+HTTP 200
+Descripción: Este es el código de estado más común y significa que la solicitud del cliente fue exitosa y el servidor ha devuelto el contenido solicitado en el cuerpo de la respuesta.
+
+HTTP 302
+Descripción: Este código de estado indica que el recurso solicitado se ha movido temporalmente a una nueva URL, y el cliente debe realizar una nueva solicitud a la URL proporcionada en el encabezado Location.
+
+Non-HTTP Responses
+Descripción: En el contexto de herramientas de prueba como Apache JMeter, las "Non-HTTP Responses" se refieren a respuestas que no cumplen con el protocolo HTTP esperado.
+![11](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/22b8efa5-b3f3-4060-8245-47f5bebd2b24)
+
+
+
+
