@@ -75,6 +75,8 @@ Esto nos respalda lo anteriormente dicho.
 
 
 Este gráfico nos muestra lo siguiente:
+
+
 HTTP 200
 Descripción: Este es el código de estado más común y significa que la solicitud del cliente fue exitosa y el servidor ha devuelto el contenido solicitado en el cuerpo de la respuesta.
 
@@ -87,6 +89,7 @@ Descripción: En el contexto de herramientas de prueba como Apache JMeter, las "
 
 ![11](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/88949843/22b8efa5-b3f3-4060-8245-47f5bebd2b24)
 
+Podría mejorarse el rendimiento de esto, sin embargo podemos observar una buena tasa de respuestas a las solicitudes.
 
 
 
