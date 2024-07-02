@@ -1,6 +1,7 @@
+![WhatsApp Image 2024-06-30 at 17 48 38](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/5d4bb847-a1bb-43f6-b628-d5e66e843370)
 ![WhatsApp Image 2024-06-30 at 17 48 15](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/3f1cfeb6-a166-4c16-9e79-83374286d6e8)
 ![WhatsApp Image 2024-06-30 at 17 48 25](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/6f981af2-88c0-431a-abfa-b3030273a9d6)
-![WhatsApp Image 2024-06-30 at 17 48 38](https://github.com/Nick4508/INF225-2024-1-PAR201-GRUPO-23/assets/83096192/5d4bb847-a1bb-43f6-b628-d5e66e843370)
+
 
 *SEEEE*
 
