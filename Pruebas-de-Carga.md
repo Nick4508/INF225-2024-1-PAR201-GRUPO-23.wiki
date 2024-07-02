@@ -27,7 +27,7 @@
 
 ### Conclusión
 
-El gráfico muestra que el sistema tiene una variabilidad considerable en los tiempos de respuesta, con una desviación estándar de 1322 ms. La media de 602 ms sugiere que, aunque la mayoría de las respuestas son rápidas (mediana de 49 ms), hay algunas respuestas significativamente más lentas que elevan el tiempo promedio. El rendimiento de 137.999 peticiones por minuto indica que el sistema puede manejar una cantidad moderada de carga, pero la variabilidad en los tiempos de respuesta podría ser un área de mejora.
+El gráfico muestra que el sistema tiene una variabilidad considerable en los tiempos de respuesta, con una desviación estándar de 1322 ms. La media de 602 ms sugiere que, aunque la mayoría de las respuestas son rápidas (mediana de 49 ms), hay algunas respuestas significativamente más lentas que elevan el tiempo promedio. El rendimiento de 137.999 peticiones por minuto indica que el sistema puede manejar una cantidad moderada de carga, pero la variabilidad en los tiempos de respuesta podría ser un área de mejora, aun así tenemos un rendimiento de 2.3/sec.
 
 **Medidas para contrarrestar los problemas**:
 
@@ -52,7 +52,7 @@ El gráfico muestra que el sistema tiene una variabilidad considerable en los ti
 4. **Número de Muestras**: Se registraron 654 muestras. Esto proporciona una base de datos bastante amplia para realizar un análisis significativo de los tiempos de respuesta.
 
 **Conclusión General**:
-El sistema bajo prueba muestra una alta variabilidad en los tiempos de respuesta, con algunos tiempos de respuesta muy altos que están afectando la media. Sin embargo, el rendimiento general en términos de peticiones por minuto es bastante alto. Esto podría indicar que aunque el sistema puede manejar una gran cantidad de peticiones, la consistencia de los tiempos de respuesta necesita ser mejorada para asegurar una experiencia de usuario más uniforme.
+El sistema bajo prueba muestra una alta variabilidad en los tiempos de respuesta, con algunos tiempos de respuesta muy altos que están afectando la media. Sin embargo, el rendimiento general en términos de peticiones por minuto es bastante alto además de un rendimiento del 1.1/sec. Esto podría indicar que aunque el sistema puede manejar una gran cantidad de peticiones, la consistencia de los tiempos de respuesta necesita ser mejorada para asegurar una experiencia de usuario más uniforme.
 
 **Medidas para contrarrestar los problemas**:
 - Investigar y mitigar las causas de los tiempos de respuesta extremadamente altos.
