@@ -29,3 +29,4 @@ Fueron considerados ya que son quienes interactuarán con el software.
 ## Hito 5
 * [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
 * [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga)
+* [Pruebas propuestas](Pruebas-propuestas)
