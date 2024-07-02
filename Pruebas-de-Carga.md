@@ -27,7 +27,7 @@
 
 ### Conclusión
 
-El gráfico muestra que el sistema tiene una variabilidad considerable en los tiempos de respuesta, con una desviación estándar de 1322 ms. La media de 602 ms sugiere que, aunque la mayoría de las respuestas son rápidas (mediana de 49 ms), hay algunas respuestas significativamente más lentas que elevan el tiempo promedio. El rendimiento de 137.9899 peticiones por minuto indica que el sistema puede manejar una cantidad moderada de carga, pero la variabilidad en los tiempos de respuesta podría ser un área de mejora.
+El gráfico muestra que el sistema tiene una variabilidad considerable en los tiempos de respuesta, con una desviación estándar de 1322 ms. La media de 602 ms sugiere que, aunque la mayoría de las respuestas son rápidas (mediana de 49 ms), hay algunas respuestas significativamente más lentas que elevan el tiempo promedio. El rendimiento de 137.999 peticiones por minuto indica que el sistema puede manejar una cantidad moderada de carga, pero la variabilidad en los tiempos de respuesta podría ser un área de mejora.
 
 **Medidas para contrarrestar los problemas**:
 
